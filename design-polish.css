@@ -556,7 +556,6 @@ html body .header-dropdown button:is(:hover,:focus-visible){
   .access-v2-button,.gw-directory-route,.gw-directory-real-screen,.gw-duty-guide,.gw-duty-steps>li,
   .gw-duty-screen,.mobile-qr-modern,.mobile-qr-card,.mobile-qr-steps,.mobile-install-option,
   .password-modern,.password-route>span,.password-route-steps,.approval-modern,.approval-image-frame,
-  .approval-form-title>div>span,.approval-company-links>a,.approval-title-rule,
   .mobile-attendance-modern,.attendance-missed-alert,.attendance-state,.flex-work-modern,
   .flex-work-route-line>span,.flex-work-example,.flex-work-time,.exception-work-modern,
   .exception-route-line>span,.exception-work-type,.required-domain-card>ol>li,.required-help,
@@ -1989,3 +1988,43 @@ html body .header-dropdown button:is(:hover,:focus-visible){
   #page#page#page #pageContent .title-guide-restored .tg-rules article>strong{margin-bottom:4px!important;font-size:21px!important}
   #page#page#page #pageContent .title-guide-restored .tg-rules article>strong em{font-size:16px!important}
 }
+
+
+/* 그룹웨어 단계 안쪽: 경로 칩·문서 링크 박스 없이 글자로 */
+#page#page#page #pageContent:has(.gw-first-day) .gw-viewer .gw-directory-route{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:6px 12px!important;margin:0 0 28px!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+#page#page#page #pageContent:has(.gw-first-day) .gw-viewer :is(.gw-directory-route,.password-route,.flex-work-route-line,.exception-route-line){display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:6px 12px!important;background:transparent!important;box-shadow:none!important}
+#page#page#page #pageContent:has(.gw-first-day) .gw-viewer :is(.gw-directory-route,.password-route,.flex-work-route-line,.exception-route-line)>:is(span,strong){display:inline!important;width:auto!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;font-size:15px!important;line-height:1.6!important;font-weight:700!important;color:#14181e!important}
+#page#page#page #pageContent:has(.gw-first-day) .gw-viewer :is(.gw-directory-route,.password-route,.flex-work-route-line,.exception-route-line)>:is(span,strong):last-child{color:#e32526!important}
+#page#page#page #pageContent:has(.gw-first-day) .gw-viewer :is(.gw-directory-route,.password-route,.flex-work-route-line,.exception-route-line)>i{display:inline!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;font-style:normal!important;font-size:14px!important;line-height:1!important;color:#e32526!important}
+
+
+#page#page#page #pageContent:has(.gw-first-day) .gw-viewer .mobile-install-toggle>i{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:auto!important;height:auto!important;min-width:0!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;font-style:normal!important;font-size:22px!important;font-weight:700!important;color:#e32526!important}
+
+
+
+/* 계열사: 가운데 THINKWARE를 기본 선택으로, 누를 수 있는 버튼 */
+#page#page#page #pageContent .affiliate-orbit-core[role="button"]{cursor:pointer!important;transition:transform .3s cubic-bezier(.2,.75,.25,1),box-shadow .3s!important}
+#page#page#page #pageContent .affiliate-orbit-core[role="button"]:not(.active){box-shadow:none!important}
+#page#page#page #pageContent .affiliate-orbit-core[role="button"]:is(:hover,:focus-visible){transform:scale(1.04)!important}
+#page#page#page #pageContent .affiliate-orbit-core[role="button"]:focus-visible{outline:2px solid #e32526!important;outline-offset:4px!important}
+
+/* 그룹웨어 단계 목록: PC에서 스크롤을 따라 내려오도록 (상단 헤더 80 + 돌아가기 줄 64 아래) */
+@media(min-width:761px){#page#page#page #pageContent .gw-guide>.gw-steps{position:sticky!important;top:168px!important;align-self:start!important;z-index:2!important}}
+
+/* 인사 탭 화면: 가림 없는 새 캡처(1531x899)로 교체, 액자 비율을 사진과 같게 해 표시 위치를 맞춘다 */
+#page#page#page #pageContent .approval-hr-step .approval-image-frame{height:auto!important;min-height:0!important;aspect-ratio:1531/899!important;padding:0!important;background:#fff!important}
+#page#page#page #pageContent .approval-hr-step .approval-image-frame img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:contain!important}
+#page#page#page #pageContent .approval-hr-step .approval-hr-pointer{left:4.05%!important;top:10.12%!important;width:3.27%!important;height:3.56%!important}
+#page#page#page #pageContent .approval-hr-step .approval-hr-pointer{display:block!important;z-index:6!important}
+
+/* ERP 1단계: 시스템계정신청서 작성 → 누르면 작성 예시 사진 */
+.required-flow .rf-route .rf-route-link{display:inline-flex;align-items:baseline;gap:8px;margin:0;padding:0;background:none;border:0;font:inherit;color:inherit;cursor:pointer;text-align:left}
+.required-flow .rf-route .rf-route-link b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.required-flow .rf-route .rf-route-link em{font-style:normal;font-size:13px;font-weight:600;color:#6b7380;white-space:nowrap}
+.required-flow .rf-route .rf-route-link:hover em{color:#e32526}
+.required-flow .rf-route .rf-route-link:focus-visible{outline:2px solid #e32526;outline-offset:3px}
+
+/* 그룹웨어 4단계: 태블릿 폭에서 비밀번호 카드와 변경 경로가 한 줄에 안 들어가 경로 칸이 4px로 눌리던 문제 */
+@media(max-width:960px){#page#page#page #pageContent:has(.gw-first-day) .gw-viewer .password-modern-main{grid-template-columns:minmax(0,1fr)!important}}
+/* 그룹웨어 8단계 예외근무 핵심 문구: 좁은 화면에서 줄바꿈 허용 */
+#page#page#page #pageContent .exception-work-critical h4{white-space:normal!important;word-break:keep-all!important;overflow-wrap:anywhere!important}
