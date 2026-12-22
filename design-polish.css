@@ -2576,3 +2576,4 @@ html body .hero#hero .hero-copy>p:last-child{font-size:20px!important;font-weigh
 #page#page#page #pageContent .resort-guide .resort-cost>div{display:grid!important;grid-template-columns:80px minmax(0,1fr)!important;gap:12px!important;padding:4px 0!important}
 #page#page#page #pageContent .resort-guide .resort-cost dt{margin:0!important;font-size:15px!important;line-height:1.7!important;font-weight:700!important;color:#14181e!important}
 #page#page#page #pageContent .resort-guide .resort-cost dd{margin:0!important;font-size:15px!important;line-height:1.7!important;color:#4d5560!important;word-break:keep-all!important}
+.rf-shot.rf-static,.rf-shot.rf-static img{cursor:default!important}
