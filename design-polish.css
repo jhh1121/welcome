@@ -986,7 +986,7 @@ html body .header-dropdown button:is(:hover,:focus-visible){
 #page#page #pageContent .company-overview .company-facts article::before,#page#page #pageContent .company-overview .company-facts article::after{display:none!important}
 #page#page #pageContent .company-overview .company-facts article>span{display:block!important;margin:0 0 8px!important;font-size:14px!important;font-weight:500!important;letter-spacing:0!important;color:#6b7380!important}
 #page#page #pageContent .company-overview .company-facts article>strong{display:inline!important;margin:0!important;font-size:24px!important;font-weight:700!important;line-height:1.35!important;letter-spacing:-.01em!important;color:#14181e!important}
-#page#page #pageContent .company-overview .company-facts article>small{display:inline!important;margin:0 0 0 8px!important;font-size:13px!important;font-weight:400!important;letter-spacing:0!important;color:#8a919c!important}
+#page#page #pageContent .company-overview .company-facts article>small{display:inline!important;margin:0 0 0 8px!important;font-size:13px!important;font-weight:400!important;letter-spacing:0!important;color:#666e7a!important}
 #page#page #pageContent .company-overview .company-facts article:nth-child(-n+2)>small{display:none!important}
 
 #page#page #pageContent .company-overview .company-section-heading{margin:96px 0 32px!important;padding:0!important;border:0!important;background:transparent!important}
@@ -1025,7 +1025,7 @@ html body .header-dropdown button:is(:hover,:focus-visible){
 #page#page #pageContent .company-overview .business-group-head{display:block!important}
 #page#page #pageContent .company-overview .business-group-head>*{margin-left:0!important;padding-left:0!important}
 #page#page #pageContent .company-overview .business-group-head>:empty{display:none!important}
-#page#page #pageContent .company-overview .business-list>*>:first-child{color:#8a919c!important}
+#page#page #pageContent .company-overview .business-list>*>:first-child{color:#666e7a!important}
 #page#page#page #pageContent .company-overview .business-group .business-group-head{padding-left:0!important;padding-right:0!important}
 #page#page#page #pageContent .company-overview .business-group .business-group-head *{margin-left:0!important;padding-left:0!important}
 @media(max-width:760px){#page#page#page #pageContent .company-overview .affiliate-orbit-details,#page#page#page #pageContent .company-overview .affiliate-orbit-panel{margin-left:0!important;padding-left:0!important;padding-right:0!important;width:100%!important}}
@@ -1297,11 +1297,11 @@ html body .header-dropdown button:is(:hover,:focus-visible){
 .required-flow.it-flow .it-password{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:24px 0 0;padding-top:18px;border-top:1px solid #e6e8eb}
 .required-flow.it-flow .it-password span{font-size:14px;color:#6b7380}
 .required-flow.it-flow .it-password strong{font-size:22px;line-height:1.3;font-weight:800;color:#e32526}
-.required-flow.it-flow .it-password small{font-size:13px;color:#8a919c}
+.required-flow.it-flow .it-password small{font-size:13px;color:#666e7a}
 .required-flow.it-flow .it-contact{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:64px}
 .required-flow.it-flow .it-contact h4{font-size:24px;line-height:1.35}
 .required-flow.it-flow .rf-people{margin-top:0;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
-.required-flow.it-flow .rf-people small{grid-column:1 / -1;font-size:13px;color:#8a919c}
+.required-flow.it-flow .rf-people small{grid-column:1 / -1;font-size:13px;color:#666e7a}
 
 @media(max-width:960px){
   .required-flow.it-flow .rf-step{grid-template-columns:minmax(0,1fr);row-gap:18px}
@@ -1386,7 +1386,7 @@ html body .header-dropdown button:is(:hover,:focus-visible){
 #page#page#page #pageContent .benefit-event-guide .event-table-card{margin:0!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
 #page#page#page #pageContent .benefit-event-guide .event-table-title{display:flex!important;justify-content:flex-end!important;margin:0 0 8px!important;padding:0!important;background:transparent!important;border:0!important}
 #page#page#page #pageContent .benefit-event-guide .event-table-title strong{display:none!important}
-#page#page#page #pageContent .benefit-event-guide .event-table-title span{font-size:13px!important;color:#8a919c!important}
+#page#page#page #pageContent .benefit-event-guide .event-table-title span{font-size:13px!important;color:#666e7a!important}
 #page#page#page #pageContent .benefit-event-guide .event-table-scroll{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
 #page#page#page #pageContent .benefit-event-guide :is(.event-support-table,.mutual-fee-final-table){border-collapse:collapse!important;background:transparent!important;border:0!important;box-shadow:none!important}
 #page#page#page #pageContent .benefit-event-guide :is(.event-support-table,.mutual-fee-final-table) th{padding:10px 12px!important;background:transparent!important;border:0!important;border-top:1px solid #14181e!important;border-bottom:1px solid #d7dbe0!important;font-size:13px!important;font-weight:600!important;letter-spacing:0!important;text-align:left!important;color:#6b7380!important}
@@ -1441,7 +1441,7 @@ html body .header-dropdown button:is(:hover,:focus-visible){
 
 /* 모바일 표: 가로 이동 안내는 글자만, 첫 열은 고정 유지 */
 @media(max-width:700px){
-  #page#page#page #pageContent .benefit-event-guide .event-table-scroll::before{margin:0 0 8px!important;padding:0!important;background:transparent!important;border-radius:0!important;font-size:13px!important;font-weight:500!important;color:#8a919c!important}
+  #page#page#page #pageContent .benefit-event-guide .event-table-scroll::before{margin:0 0 8px!important;padding:0!important;background:transparent!important;border-radius:0!important;font-size:13px!important;font-weight:500!important;color:#666e7a!important}
   #page#page#page #pageContent .benefit-event-guide .event-support-table th:first-child{background:#fff!important;color:#6b7380!important}
   #page#page#page #pageContent .benefit-event-guide .event-support-table :is(th,td):first-child{padding-right:10px!important;box-shadow:1px 0 0 #eceef1!important}
   #page#page#page #pageContent .benefit-event-guide .event-support-table .event-category-row td:first-child{box-shadow:none!important}
@@ -1500,7 +1500,7 @@ html body .header-dropdown button:is(:hover,:focus-visible){
 #page#page#page #pageContent .resort-guide .resort-days-card{width:auto!important;min-height:0!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
 #page#page#page #pageContent .resort-guide .resort-days-card-head{display:block!important;margin:0 0 10px!important;padding:0!important;background:transparent!important;border:0!important}
 #page#page#page #pageContent .resort-guide .resort-days-card-head>div{display:none!important}
-#page#page#page #pageContent .resort-guide .resort-days-card-head p{width:auto!important;margin:0!important;font-size:13px!important;line-height:1.6!important;text-align:right!important;color:#8a919c!important}
+#page#page#page #pageContent .resort-guide .resort-days-card-head p{width:auto!important;margin:0!important;font-size:13px!important;line-height:1.6!important;text-align:right!important;color:#666e7a!important}
 #page#page#page #pageContent .resort-guide .resort-days-table{margin:0!important;padding:0!important;background:transparent!important;border:0!important;border-top:1px solid #14181e!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
 #page#page#page #pageContent .resort-guide .resort-days-row{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;align-items:center!important;min-height:0!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;border-bottom:1px solid #eceef1!important;border-radius:0!important;box-shadow:none!important}
 #page#page#page #pageContent .resort-guide .resort-days-row>*{min-height:0!important;padding:13px 8px!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;font-size:15px!important;line-height:1.5!important;font-weight:500!important;text-align:center!important;color:#4d5560!important}
@@ -1686,11 +1686,11 @@ html body .header-dropdown button:is(:hover,:focus-visible){
 #page#page#page #pageContent .workweek-guide .workweek-image-copy p{margin:0!important;font-size:15px!important;line-height:1.75!important;color:#4d5560!important}
 #page#page#page #pageContent .workweek-guide .workweek-copy-note{display:block!important;margin:12px 0 0!important;padding:0!important}
 #page#page#page #pageContent .workweek-guide .workweek-copy-note i{display:none!important}
-#page#page#page #pageContent .workweek-guide .workweek-copy-note span{font-size:13px!important;line-height:1.6!important;color:#8a919c!important}
+#page#page#page #pageContent .workweek-guide .workweek-copy-note span{font-size:13px!important;line-height:1.6!important;color:#666e7a!important}
 #page#page#page #pageContent .workweek-guide .workweek-schedule-board{width:auto!important;min-height:0!important;margin:0!important;padding:0!important;background:transparent!important;background-image:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
 #page#page#page #pageContent .workweek-guide .workweek-board-top,#page#page#page #pageContent .workweek-guide .workweek-board-summary{display:none!important}
 #page#page#page #pageContent .workweek-guide .workweek-clock-row{display:grid!important;grid-template-columns:repeat(10,minmax(0,1fr))!important;margin:0 0 8px!important;padding:0!important}
-#page#page#page #pageContent .workweek-guide .workweek-clock-row span{padding:0!important;background:transparent!important;font-size:13px!important;line-height:1.4!important;font-weight:500!important;text-align:left!important;color:#8a919c!important}
+#page#page#page #pageContent .workweek-guide .workweek-clock-row span{padding:0!important;background:transparent!important;font-size:13px!important;line-height:1.4!important;font-weight:500!important;text-align:left!important;color:#666e7a!important}
 #page#page#page #pageContent .workweek-guide .workweek-track{display:grid!important;grid-template-columns:4fr 5fr!important;gap:6px!important;width:90%!important;min-height:0!important;height:auto!important;margin:0!important;padding:0!important;background:transparent!important;background-image:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
 #page#page#page #pageContent .workweek-guide :is(.workweek-track-rest,.workweek-track-work){display:block!important;width:auto!important;min-height:0!important;height:auto!important;margin:0!important;padding:14px 0 0!important;background:transparent!important;background-image:none!important;border:0!important;border-top:5px solid #d7dbe0!important;border-radius:0!important;box-shadow:none!important;text-align:left!important}
 #page#page#page #pageContent .workweek-guide .workweek-track-work{border-top-color:#e32526!important}
@@ -2028,3 +2028,551 @@ html body .header-dropdown button:is(:hover,:focus-visible){
 @media(max-width:960px){#page#page#page #pageContent:has(.gw-first-day) .gw-viewer .password-modern-main{grid-template-columns:minmax(0,1fr)!important}}
 /* 그룹웨어 8단계 예외근무 핵심 문구: 좁은 화면에서 줄바꿈 허용 */
 #page#page#page #pageContent .exception-work-critical h4{white-space:normal!important;word-break:keep-all!important;overflow-wrap:anywhere!important}
+
+
+/* 최종 점검 수정 (2026-12) */
+html:has(#page.open){overflow-y:hidden!important}
+.hero-copy h1 span{color:#fff!important;-webkit-text-stroke:0!important}
+#page#page#page #pageContent .rf-must{margin:10px 0 12px!important;padding:0!important;list-style:none!important}
+#page#page#page #pageContent .rf-must li{padding:7px 0!important;border-bottom:1px solid #eceef1!important;font-size:15px!important;line-height:1.5!important;font-weight:700!important;color:#14181e!important}
+#page#page#page #pageContent .rf-mail .rf-mailto{display:block!important;width:fit-content!important;margin:4px 0 0!important;font-size:15px!important;font-weight:700!important;color:#e32526!important;text-decoration:underline!important;text-underline-offset:4px!important}
+#page#page#page #pageContent .workweek-guide .flex-time-point span,#page#page#page #pageContent .flex-time-point span{color:#666e7a!important}
+@media(min-width:961px){#page#page#page #pageContent .pc-access-information{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:760px){
+  #page#page#page #pageContent .benefit-event-guide .event-support-table{display:block!important;width:100%!important;min-width:0!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table thead{display:none!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table tbody{display:block!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table tr:not(.event-row-hidden){display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px 12px!important;padding:18px 0!important;border-bottom:1px solid #d7dbe0!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table tr.event-category-row:not(.event-row-hidden){display:block!important;padding:26px 0 8px!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table tr.event-category-row td{display:block!important;padding:0!important;border:0!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table tr:not(.event-category-row) td,#page#page#page #pageContent .benefit-event-guide .event-support-table tr:not(.event-category-row) td:first-child{position:static!important;display:block!important;width:auto!important;min-width:0!important;padding:0!important;border:0!important;box-shadow:none!important;text-align:left!important;white-space:normal!important;word-break:keep-all!important;font-size:15px!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table tr:not(.event-category-row) td:first-child{grid-column:1/-1!important;font-size:17px!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table tr:not(.event-category-row) td:nth-child(n+5){grid-column:1/-1!important;font-size:14px!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table tr:not(.event-category-row) td:nth-child(n+2)::before{display:block!important;margin:0 0 2px!important;font-size:13px!important;font-weight:500!important;color:#666e7a!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table td:nth-child(2)::before{content:"회사 지원"!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table td:nth-child(3)::before{content:"상조회"!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table td:nth-child(4)::before{content:"휴가"!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table tr:not(.event-category-row) td:nth-child(5)::before{content:"증빙서류 "!important;display:inline!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table tr:not(.event-category-row) td:nth-child(6)::before{content:"비고 "!important;display:inline!important}
+  #page#page#page #pageContent .benefit-event-guide .event-support-table td.is-blank:nth-child(n+5){display:none!important}
+  #page#page#page #pageContent .benefit-event-guide .event-table-scroll:has(.event-support-table)::before{display:none!important}
+}
+
+/* 임직원 조회 사진: 이름을 가리던 딱지 제거 */
+#page#page#page #pageContent .gw-real-screen-frame::before{content:none!important;display:none!important}
+
+/* 타각 휴대폰 그림: 테두리 때문에 생긴 아래쪽 흰 틈 제거 */
+#page#page#page #pageContent .gw-guide .gw-viewer .mobile-attendance-modern .attendance-phone{aspect-ratio:auto!important;height:auto!important}
+#page#page#page #pageContent .gw-guide .gw-viewer .mobile-attendance-modern .attendance-phone img{height:auto!important;aspect-ratio:1290/2796!important;border-radius:0!important;background:#000!important}
+
+/* 1. 빛 번짐 제거, 영상→제품은 단순 교차 전환 */
+html body .hero .sweep{display:none!important}
+html body .hero .dashcam::before{content:none!important}
+html body .hero .drive-video{animation-name:calmVideo!important}
+@keyframes calmVideo{0%{opacity:0}7%,42%{opacity:1}54%,100%{opacity:0}}
+/* 2. 제목 위 영어 라벨 제거 */
+html body .hero p.eyebrow,html body #history .story-heading p.eyebrow,html body #network .network-heading p.eyebrow{display:none!important}
+/* 3. 메뉴 바: 단색, 흰 화면에서는 흰 바 */
+html body .header{background:rgba(5,8,13,.88)!important;box-shadow:none!important;transition:background-color .25s ease,border-color .25s ease!important}
+html body.nav-light .header{background:rgba(255,255,255,.94)!important;border-bottom:1px solid #e3e6ea!important}
+html body.nav-light .header .header-menu>a,html body.nav-light .header .header-menu-trigger,html body.nav-light .header .header-menu :is(a,button):not(.header-dropdown *){color:#14181e!important}
+html body.nav-light .header .mobile-menu-toggle{background:transparent!important;color:#14181e!important;border-color:transparent!important}
+html body.nav-light .header .mobile-menu-toggle span{background:#14181e!important}
+/* 4. 연혁 점: 단순한 점 */
+html body #history .history-item::before{box-shadow:none!important;border:0!important}
+html body #history .history-line::before{background:#d7dbe0!important}
+
+/* 굵기: 제목 700, 항목 600, 나머지 400~500 */
+#page#page#page#page #pageContent section.benefit-event-guide>section.event-clean-ui>div.event-main-tabs>button.event-main-tab{font-weight:500!important}
+#page#page#page#page #pageContent p.eyebrow,
+#page#page#page#page #pageContent section.company-overview>div.company-intro>span.company-label,
+#page#page#page#page #pageContent section.company-overview>div.company-intro>strong.company-intro-line,
+#page#page#page#page #pageContent section.company-overview>div.company-intro>button.company-ceo-toggle>b,
+#page#page#page#page #pageContent section.company-overview section.company-ceo-panel>div.company-ceo-panel-inner>div.company-ceo-message>small,
+#page#page#page#page #pageContent section.company-overview section.company-ceo-panel>div.company-ceo-panel-inner>div.company-ceo-message>strong,
+#page#page#page#page #pageContent section.company-overview div.business-groups>article.business-group>div.business-group-head>h5,
+#page#page#page#page #pageContent section.company-overview article.business-group>div.business-list>div>span,
+#page#page#page#page #pageContent section.company-overview article.business-group>div.business-list>div>small,
+#page#page#page#page #pageContent section.company-overview article.business-group>div.business-list>div>strong,
+#page#page#page#page #pageContent section.company-overview div.affiliate-orbit>div.affiliate-orbit-map>div.affiliate-orbit-core>strong,
+#page#page#page#page #pageContent section.company-overview div.affiliate-orbit>div.affiliate-orbit-map>div.affiliate-orbit-core>span,
+#page#page#page#page #pageContent section.company-overview div.affiliate-orbit>div.affiliate-orbit-map>button.affiliate-orbit-button>span,
+#page#page#page#page #pageContent section.company-overview div.affiliate-orbit>div.affiliate-orbit-map>button.affiliate-orbit-button>strong,
+#page#page#page#page #pageContent section.company-overview div.affiliate-orbit>div.affiliate-orbit-details>article.affiliate-orbit-panel>span,
+#page#page#page#page #pageContent section.company-overview div.affiliate-orbit>div.affiliate-orbit-details>article.affiliate-orbit-panel>a.affiliate-site-link,
+#page#page#page#page #pageContent section.company-overview div.affiliate-orbit-details>article.affiliate-orbit-panel>a.affiliate-site-link>span,
+#page#page#page#page #pageContent section.company-overview article.affiliate-orbit-panel>dl.affiliate-disclosure-facts>div>dt,
+#page#page#page#page #pageContent section.company-overview article.affiliate-orbit-panel>dl.affiliate-disclosure-facts>div>dd,
+#page#page#page#page #pageContent section.gw-first-day>div.gw-first-head>div>span,
+#page#page#page#page #pageContent section.gw-first-day>div.gw-first-head>div.gw-password-box>span,
+#page#page#page#page #pageContent section.gw-first-day>div.gw-first-flow>div.gw-flow-item>span,
+#page#page#page#page #pageContent section.gw-first-day>div.gw-first-flow>div.gw-flow-item>strong,
+#page#page#page#page #pageContent section.gw-first-day>div.gw-document-grid>article>span,
+#page#page#page#page #pageContent section.gw-first-day>div.gw-document-grid>article>h4,
+#page#page#page#page #pageContent section.gw-first-day>div.gw-title-example>div>span,
+#page#page#page#page #pageContent section.gw-first-day>div.gw-title-example>div>strong,
+#page#page#page#page #pageContent section.gw-first-day>div.gw-title-example>p,
+#page#page#page#page #pageContent section.gw-first-day>div.gw-submit-notice>span,
+#page#page#page#page #pageContent section.gw-first-day>div.gw-submit-notice>p>strong,
+#page#page#page#page #pageContent div.gw-guide>aside.gw-steps>button.gw-step.active>small,
+#page#page#page#page #pageContent div.gw-guide>aside.gw-steps>button.gw-step.active>strong,
+#page#page#page#page #pageContent div.gw-guide>aside.gw-steps>button.gw-step>small,
+#page#page#page#page #pageContent div.gw-guide>section.gw-password-information>div.gw-password-icon>span,
+#page#page#page#page #pageContent div.gw-guide>section.gw-password-information>div.gw-password-copy>span.gw-password-label,
+#page#page#page#page #pageContent div.gw-guide>section.gw-password-information>button.gw-password-value>span,
+#page#page#page#page #pageContent div.gw-guide>section.gw-password-information>div.gw-password-toast,
+#page#page#page#page #pageContent div.gw-guide section.gw-employee-directory>header.gw-directory-head>div>span,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.gw-employee-directory>div.gw-directory-route>span,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.gw-employee-directory>div.gw-directory-route>i,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.gw-employee-directory>div.gw-directory-route>strong,
+#page#page#page#page #pageContent div.gw-guide figure.gw-directory-real-screen>div.gw-real-screen-head>div>span,
+#page#page#page#page #pageContent div.gw-guide figure.gw-directory-real-screen>div.gw-real-screen-head>div>strong,
+#page#page#page#page #pageContent div.gw-guide figure.gw-directory-real-screen>div.gw-real-screen-frame>span.gw-search-pointer>b,
+#page#page#page#page #pageContent div.gw-guide figure.gw-directory-real-screen>div.gw-real-screen-frame>span.gw-org-pointer>b,
+#page#page#page#page #pageContent div.gw-guide section.gw-duty-guide>header.gw-duty-head>div>span,
+#page#page#page#page #pageContent div.gw-guide section.gw-duty-guide>ol.gw-duty-steps>li>span,
+#page#page#page#page #pageContent div.gw-guide div.gw-duty-screens>figure.gw-duty-screen>span.gw-profile-pointer.gw-profile-pointer-photo>b,
+#page#page#page#page #pageContent div.gw-guide div.gw-duty-screens>figure.gw-duty-screen>span.gw-profile-pointer.gw-profile-pointer-setting>b,
+#page#page#page#page #pageContent div.gw-guide div.gw-duty-screens>figure.gw-duty-screen>figcaption>strong,
+#page#page#page#page #pageContent div.gw-guide figure.gw-duty-screen>div.gw-duty-image-wrap>span.gw-duty-field-pointer>b,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>header.gw-viewer-head>div>small,
+#page#page#page#page #pageContent div.gw-guide>section.gw-viewer>header.gw-viewer-head>div.gw-count,
+#page#page#page#page #pageContent div.gw-guide section.pc-access-guide>div.pc-access-guide-header>div>span.pc-access-guide-label,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.pc-access-guide>div.pc-access-address>a,
+#page#page#page#page #pageContent div.gw-guide section.pc-access-guide>div.pc-access-information>article.pc-access-info-card>strong,
+#page#page#page#page #pageContent div.gw-guide div.pc-access-information>article.pc-access-info-card>p>b,
+#page#page#page#page #pageContent div.gw-guide section.pc-access-guide>div.pc-access-information>article.pc-access-info-card>div.pc-access-example,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.pc-access-guide>p.pc-access-warning>strong,
+#page#page#page#page #pageContent div.gw-guide>section.gw-viewer>footer.gw-controls>button,
+#page#page#page#page #pageContent div.gw-guide.directory-mode>aside.gw-steps>button.gw-step>small,
+#page#page#page#page #pageContent div.gw-guide.directory-mode>aside.gw-steps>button.gw-step.active>small,
+#page#page#page#page #pageContent div.gw-guide.directory-mode>aside.gw-steps>button.gw-step.active>strong,
+#page#page#page#page #pageContent div.gw-guide.directory-mode>section.gw-password-information>div.gw-password-icon>span,
+#page#page#page#page #pageContent div.gw-guide.directory-mode>section.gw-password-information>div.gw-password-copy>span.gw-password-label,
+#page#page#page#page #pageContent div.gw-guide.directory-mode>section.gw-password-information>button.gw-password-value>span,
+#page#page#page#page #pageContent div.gw-guide.directory-mode>section.gw-password-information>div.gw-password-toast,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer.tw-revealing>section.gw-employee-directory>div.gw-directory-route>span,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer.tw-revealing>section.gw-employee-directory>div.gw-directory-route>i,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer.tw-revealing>section.gw-employee-directory>div.gw-directory-route>strong,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer.tw-revealing>header.gw-viewer-head>div>small,
+#page#page#page#page #pageContent div.gw-guide.directory-mode>section.gw-viewer.tw-revealing>header.gw-viewer-head>div.gw-count,
+#page#page#page#page #pageContent div.gw-guide.directory-mode>section.gw-viewer.tw-revealing>footer.gw-controls>button,
+#page#page#page#page #pageContent div.gw-guide section.mobile-qr-modern>div.mobile-qr-body>figure.mobile-qr-card>figcaption.mobile-qr-card-caption,
+#page#page#page#page #pageContent div.gw-guide section.mobile-qr-modern>div.mobile-qr-body>div.mobile-qr-content>h4,
+#page#page#page#page #pageContent div.gw-guide div.mobile-qr-content>div.mobile-qr-steps>article.mobile-qr-step>small,
+#page#page#page#page #pageContent div.gw-guide div.mobile-qr-content>div.mobile-qr-steps>article.mobile-qr-step>strong,
+#page#page#page#page #pageContent div.gw-guide div.mobile-install-guides>article.mobile-install-option>button.mobile-install-toggle>span,
+#page#page#page#page #pageContent div.gw-guide div.mobile-install-guides>article.mobile-install-option>button.mobile-install-toggle>strong,
+#page#page#page#page #pageContent div.gw-guide div.mobile-install-guides>article.mobile-install-option>button.mobile-install-toggle>i,
+#page#page#page#page #pageContent div.gw-guide div.mobile-install-panel>div>button.mobile-guide-zoom>span.mobile-guide-zoom-hint,
+#page#page#page#page #pageContent div.gw-guide div.mobile-install-guides>article.mobile-install-option.mobile-install-combined>button.mobile-install-toggle>span,
+#page#page#page#page #pageContent div.gw-guide div.mobile-install-guides>article.mobile-install-option.mobile-install-combined>button.mobile-install-toggle>strong,
+#page#page#page#page #pageContent div.gw-guide div.mobile-install-guides>article.mobile-install-option.mobile-install-combined>button.mobile-install-toggle>i,
+#page#page#page#page #pageContent div.gw-guide div.mobile-install-panel>div.mobile-combined-guides>section>h5,
+#page#page#page#page #pageContent div.gw-guide div.mobile-combined-guides>section>button.mobile-guide-zoom>span.mobile-guide-zoom-hint,
+#page#page#page#page #pageContent div.gw-guide>section.gw-viewer.tw-revealing>header.gw-viewer-head>div.gw-count,
+#page#page#page#page #pageContent div.gw-guide section.password-modern>header.password-modern-header>div>span.password-modern-eyebrow,
+#page#page#page#page #pageContent div.gw-guide section.password-modern>div.password-modern-main>section.password-key-card>span.password-key-label,
+#page#page#page#page #pageContent div.gw-guide section.password-modern>div.password-modern-main>section.password-key-card>h4,
+#page#page#page#page #pageContent div.gw-guide section.password-modern>div.password-modern-main>section.password-key-card>button.password-copy-button,
+#page#page#page#page #pageContent div.gw-guide section.password-modern>div.password-modern-main>section.password-route-card>span.password-route-label,
+#page#page#page#page #pageContent div.gw-guide section.password-modern>div.password-modern-main>section.password-route-card>h4,
+#page#page#page#page #pageContent div.gw-guide div.password-modern-main>section.password-route-card>div.password-route>span,
+#page#page#page#page #pageContent div.gw-guide div.password-modern-main>section.password-route-card>div.password-route>i,
+#page#page#page#page #pageContent div.gw-guide div.password-route-steps>article.password-route-step>div>strong,
+#page#page#page#page #pageContent div.gw-guide section.password-modern>div.password-security>article>small,
+#page#page#page#page #pageContent div.gw-guide section.password-modern>div.password-security>article>strong,
+#page#page#page#page #pageContent div.gw-guide>section.gw-viewer.tw-revealing>footer.gw-controls>button,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer.tw-revealing>header.gw-viewer-head.attendance-hidden>div>small,
+#page#page#page#page #pageContent div.gw-guide>section.gw-viewer.tw-revealing>header.gw-viewer-head.attendance-hidden>div.gw-count,
+#page#page#page#page #pageContent div.gw-guide>section.gw-viewer.tw-revealing>footer.gw-controls.attendance-hidden>button,
+#page#page#page#page #pageContent div.gw-guide section.approval-modern>header.approval-modern-head>div>small,
+#page#page#page#page #pageContent div.gw-guide article.approval-screen-card>div.approval-image-frame>div.approval-nav-focus>span,
+#page#page#page#page #pageContent div.gw-guide div.approval-screen-grid>article.approval-screen-card>div.approval-screen-copy>h4,
+#page#page#page#page #pageContent div.gw-guide article.approval-screen-card>div.approval-screen-copy>p>span.no-break,
+#page#page#page#page #pageContent div.gw-guide article.approval-screen-card>div.approval-image-frame>span.approval-write-pointer>b,
+#page#page#page#page #pageContent div.gw-guide article.approval-screen-card.approval-hr-step>div.approval-image-frame>span.approval-hr-pointer>b,
+#page#page#page#page #pageContent div.gw-guide div.approval-screen-grid>article.approval-screen-card.approval-hr-step>div.approval-screen-copy>h4,
+#page#page#page#page #pageContent div.gw-guide section.approval-form-panel>div.approval-form-title>div>strong,
+#page#page#page#page #pageContent div.gw-guide section.approval-form-panel>div.approval-company-grid>article.approval-company-card>span,
+#page#page#page#page #pageContent div.gw-guide div.approval-company-grid>article.approval-company-card>div.approval-company-links>a,
+#page#page#page#page #pageContent div.gw-guide section.approval-modern>section.approval-form-panel>p.approval-important>strong,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>header.gw-viewer-head.attendance-hidden>div>small,
+#page#page#page#page #pageContent div.gw-guide>section.gw-viewer>header.gw-viewer-head.attendance-hidden>div.gw-count,
+#page#page#page#page #pageContent div.gw-guide>section.gw-viewer>footer.gw-controls.attendance-hidden>button,
+#page#page#page#page #pageContent div.gw-guide section.mobile-attendance-modern>header.attendance-modern-head>div>small,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.mobile-attendance-modern>aside.attendance-missed-alert>strong,
+#page#page#page#page #pageContent div.gw-guide div.attendance-step-grid>article.attendance-step-card>div.attendance-step-copy>h4,
+#page#page#page#page #pageContent div.gw-guide section.mobile-attendance-modern>div.attendance-state>div>strong,
+#page#page#page#page #pageContent div.gw-guide section.flex-work-modern>header.flex-work-header>div>span.flex-work-eyebrow,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.flex-work-modern>section.flex-work-process>span.flex-work-section-label,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.flex-work-modern>section.flex-work-process>h4,
+#page#page#page#page #pageContent div.gw-guide section.flex-work-process>div.flex-work-steps>article.flex-work-step>small,
+#page#page#page#page #pageContent div.gw-guide section.flex-work-process>div.flex-work-steps>article.flex-work-step>strong,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.flex-work-modern>section.flex-work-route>h4,
+#page#page#page#page #pageContent div.gw-guide section.flex-work-modern>section.flex-work-route>div.flex-work-route-line>span,
+#page#page#page#page #pageContent div.gw-guide section.flex-work-modern>section.flex-work-route>div.flex-work-route-line>i,
+#page#page#page#page #pageContent div.gw-guide section.flex-work-route>div.flex-work-example>div.flex-work-time>strong,
+#page#page#page#page #pageContent div.gw-guide section.flex-work-modern>section.flex-work-route>div.flex-work-example>div.flex-work-example-arrow,
+#page#page#page#page #pageContent div.gw-guide section.flex-work-modern>section.flex-work-notice>div.flex-work-notice-box>strong,
+#page#page#page#page #pageContent div.gw-guide section.exception-work-modern>header.exception-work-header>div>span.exception-work-eyebrow,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.exception-work-modern>section.exception-work-critical>span.exception-work-critical-label,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.exception-work-modern>section.exception-work-critical>h4,
+#page#page#page#page #pageContent div.gw-guide section.exception-work-critical>div.exception-work-critical-grid>article.exception-critical-card>small,
+#page#page#page#page #pageContent div.gw-guide section.exception-work-critical>div.exception-work-critical-grid>article.exception-critical-card>strong,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.exception-work-modern>section.exception-work-process>span.exception-section-label,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.exception-work-modern>section.exception-work-process>h4,
+#page#page#page#page #pageContent div.gw-guide section.exception-work-process>div.exception-work-steps>article.exception-work-step>small,
+#page#page#page#page #pageContent div.gw-guide section.exception-work-process>div.exception-work-steps>article.exception-work-step>strong,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>section.exception-work-modern>section.exception-work-route>h4,
+#page#page#page#page #pageContent div.gw-guide section.exception-work-modern>section.exception-work-route>div.exception-route-line>span,
+#page#page#page#page #pageContent div.gw-guide section.exception-work-modern>section.exception-work-route>div.exception-route-line>i,
+#page#page#page#page #pageContent div.gw-guide section.exception-work-route>div.exception-work-types>div.exception-work-type>small,
+#page#page#page#page #pageContent div.gw-guide section.exception-work-route>div.exception-work-types>div.exception-work-type>strong,
+#page#page#page#page #pageContent div.gw-guide section.exception-work-modern>section.exception-work-warning>div.exception-work-warning-box>strong,
+#page#page#page#page #pageContent section.required-flow li.rf-step>div.rf-side.rf-access>div>strong,
+#page#page#page#page #pageContent section.required-flow ol.rf-steps>li.rf-step>div.rf-side.rf-access>a,
+#page#page#page#page #pageContent section.required-flow div.rf-lead>div.rf-copy>ul.rf-must>li,
+#page#page#page#page #pageContent section.required-flow dl.rf-side.rf-mail>div>dd>em,
+#page#page#page#page #pageContent section.required-flow dl.rf-side.rf-mail>div>dd>a.rf-mailto,
+#page#page#page#page #pageContent section.required-flow dl.rf-side.rf-mail>div>dd>b,
+#page#page#page#page #pageContent section.required-flow>section.rf-ref>div.rf-m365>h4,
+#page#page#page#page #pageContent section.required-flow>section.rf-ref>div.rf-m365>a,
+#page#page#page#page #pageContent section.required-flow>section.rf-ref>div.rf-help>h4,
+#page#page#page#page #pageContent section.required-flow div.rf-help>div.rf-people>div>b,
+#page#page#page#page #pageContent section.required-flow div.rf-help>div.rf-people>div>em,
+#page#page#page#page #pageContent section.required-flow>div.rf-lightbox>button,
+#page#page#page#page #pageContent section.gw-guide.erp-photo-guide.required-photo-guide>div.erp-intro.required-intro>a.support-site-link,
+#page#page#page#page #pageContent section.gw-guide.erp-photo-guide.required-photo-guide>div.required-summary>article>span,
+#page#page#page#page #pageContent section.gw-guide.erp-photo-guide.required-photo-guide>div.required-summary>article>strong,
+#page#page#page#page #pageContent section.gw-guide section.required-account-guide>article.required-m365-card>div>span,
+#page#page#page#page #pageContent section.gw-guide section.required-account-guide>article.required-m365-card>div>h4,
+#page#page#page#page #pageContent section.gw-guide.erp-photo-guide.required-photo-guide>section.required-account-guide>article.required-m365-card>a,
+#page#page#page#page #pageContent section.gw-guide section.required-account-guide>article.required-domain-card>header>span,
+#page#page#page#page #pageContent section.gw-guide section.required-account-guide>article.required-domain-card>header>h4,
+#page#page#page#page #pageContent section.gw-guide article.required-domain-card>ol>li>b,
+#page#page#page#page #pageContent section.gw-guide ol>li>p>strong,
+#page#page#page#page #pageContent section.gw-guide div.erp-layout.required-layout>nav.erp-step-list>button.erp-step.required-step.active>span.erp-step-number,
+#page#page#page#page #pageContent section.gw-guide nav.erp-step-list>button.erp-step.required-step.active>span.erp-step-copy>strong,
+#page#page#page#page #pageContent section.gw-guide div.erp-layout.required-layout>nav.erp-step-list>button.erp-step.required-step>span.erp-step-number,
+#page#page#page#page #pageContent section.gw-guide nav.erp-step-list>button.erp-step.required-step>span.erp-step-copy>strong,
+#page#page#page#page #pageContent section.gw-guide div.erp-layout.required-layout>nav.erp-step-list>div.required-help>div.system-help-icon,
+#page#page#page#page #pageContent section.gw-guide nav.erp-step-list>div.required-help>div.system-help-content>span.system-help-label,
+#page#page#page#page #pageContent section.gw-guide nav.erp-step-list>div.required-help>div.system-help-content>strong,
+#page#page#page#page #pageContent section.gw-guide div.system-help-content>div.system-help-contacts>div>span,
+#page#page#page#page #pageContent section.gw-guide div.system-help-content>div.system-help-contacts>div>b,
+#page#page#page#page #pageContent section.gw-guide div.system-help-content>div.system-help-contacts>div>em,
+#page#page#page#page #pageContent section.gw-guide div.erp-viewer>div.erp-image-frame.required-image-frame>div.erp-image-top>span,
+#page#page#page#page #pageContent section.gw-guide div.erp-viewer>div.erp-image-frame.required-image-frame>div.erp-image-top>button,
+#page#page#page#page #pageContent section.gw-guide div.erp-image-frame.required-image-frame>div.erp-image-top>button>span,
+#page#page#page#page #pageContent section.gw-guide div.erp-viewer>div.erp-description>div>span.erp-description-label,
+#page#page#page#page #pageContent section.gw-guide div.erp-description>div>div.required-tags>span,
+#page#page#page#page #pageContent section.gw-guide div.erp-description>div.erp-controls>span>strong,
+#page#page#page#page #pageContent section.required-flow div.rf-side>p.rf-route>button.rf-route-link>b,
+#page#page#page#page #pageContent section.required-flow li.rf-step>div.rf-side>p.rf-route>b,
+#page#page#page#page #pageContent section.required-flow dl.rf-mail>div>dd>b,
+#page#page#page#page #pageContent section.required-flow dl.rf-mail>div>dd>em.rf-key,
+#page#page#page#page #pageContent section.required-flow.erp-flow>section.rf-ref>div.rf-m365.rf-erp-help>h4,
+#page#page#page#page #pageContent section.required-flow section.rf-ref>div.rf-m365.rf-erp-help>p.rf-route>b,
+#page#page#page#page #pageContent section.required-flow.erp-flow>section.rf-ref>div.rf-m365.rf-erp-help>a,
+#page#page#page#page #pageContent section.required-flow.erp-flow>section.rf-ref>div.rf-help>h4,
+#page#page#page#page #pageContent section.required-flow.erp-flow>div.rf-lightbox>button,
+#page#page#page#page #pageContent section.gw-guide.erp-photo-guide>section.erp-account-first>strong,
+#page#page#page#page #pageContent section.gw-guide.erp-photo-guide>section.erp-account-first>div>span,
+#page#page#page#page #pageContent section.gw-guide.erp-photo-guide>section.erp-account-first>div>i,
+#page#page#page#page #pageContent section.gw-guide.erp-photo-guide>section.erp-account-first>div>b,
+#page#page#page#page #pageContent section.gw-guide.erp-photo-guide>section.erp-document-guide>header>span,
+#page#page#page#page #pageContent section.gw-guide section.erp-document-guide>div>article>b,
+#page#page#page#page #pageContent section.gw-guide section.erp-document-guide>div>article>h5,
+#page#page#page#page #pageContent section.gw-guide section.erp-document-guide>div>article>small,
+#page#page#page#page #pageContent section.gw-guide div.erp-layout>nav.erp-step-list>button.erp-step.active>span.erp-step-number,
+#page#page#page#page #pageContent section.gw-guide nav.erp-step-list>button.erp-step.active>span.erp-step-copy>strong,
+#page#page#page#page #pageContent section.gw-guide div.erp-layout>nav.erp-step-list>button.erp-step>span.erp-step-number,
+#page#page#page#page #pageContent section.gw-guide nav.erp-step-list>button.erp-step>span.erp-step-copy>strong,
+#page#page#page#page #pageContent section.gw-guide div.erp-viewer>div.erp-image-frame>div.erp-image-top>span,
+#page#page#page#page #pageContent section.gw-guide section.erp-help-v2>header>div>span,
+#page#page#page#page #pageContent section.gw-guide section.erp-help-v2>div.erp-help-grid>article.erp-help-route>small,
+#page#page#page#page #pageContent section.gw-guide div.erp-help-grid>article.erp-help-route>div>strong,
+#page#page#page#page #pageContent section.gw-guide section.erp-help-v2>div.erp-help-grid>article.erp-help-route>a.erp-manual-link,
+#page#page#page#page #pageContent section.gw-guide section.erp-help-v2>div.erp-help-grid>aside.erp-help-contacts>small,
+#page#page#page#page #pageContent section.gw-guide aside.erp-help-contacts>div>span>b,
+#page#page#page#page #pageContent section.gw-guide aside.erp-help-contacts>div>span>em,
+#page#page#page#page #pageContent section.required-flow div.rf-side>ul.it-list>li>b,
+#page#page#page#page #pageContent section.required-flow div.rf-side>ul.it-list>li>strong,
+#page#page#page#page #pageContent section.required-flow div.rf-steps>section.rf-step>div.rf-side>a.it-link,
+#page#page#page#page #pageContent section.required-flow section.rf-step>div.rf-side>p.it-warning>strong,
+#page#page#page#page #pageContent section.required-flow div.rf-side>div.it-wifi>div>strong,
+#page#page#page#page #pageContent section.required-flow section.rf-step>div.rf-side>p.it-password>strong,
+#page#page#page#page #pageContent section.required-flow section.rf-ref.it-contact>div.rf-people>div>b,
+#page#page#page#page #pageContent section.required-flow section.rf-ref.it-contact>div.rf-people>div>em,
+#page#page#page#page #pageContent section.it-guide>div.it-quick-links>a>span,
+#page#page#page#page #pageContent section.it-guide>div.it-quick-links>a>strong,
+#page#page#page#page #pageContent section.it-guide>div.it-section-title>span,
+#page#page#page#page #pageContent section.it-guide>div.it-guide-grid>article.it-card>div.it-card-number,
+#page#page#page#page #pageContent div.it-guide-grid>article.it-card>div.it-card-content>span,
+#page#page#page#page #pageContent div.it-guide-grid>article.it-card>div.it-card-content>h5,
+#page#page#page#page #pageContent section.it-guide div.it-card-content>ul>li>strong,
+#page#page#page#page #pageContent section.it-guide>div.it-guide-grid>article.it-card.it-card-wide>div.it-card-number,
+#page#page#page#page #pageContent div.it-guide-grid>article.it-card.it-card-wide>div.it-card-content>span,
+#page#page#page#page #pageContent div.it-guide-grid>article.it-card.it-card-wide>div.it-card-content>h5,
+#page#page#page#page #pageContent section.it-guide article.it-card.it-card-wide>div.it-card-content>div.it-warning>strong,
+#page#page#page#page #pageContent section.it-guide div.it-card-content>div.wifi-list>div>strong,
+#page#page#page#page #pageContent section.it-guide div.it-card-content>div.wifi-list>div>span,
+#page#page#page#page #pageContent section.it-guide div.it-card-content>div.wifi-list>div>small,
+#page#page#page#page #pageContent section.it-guide article.it-card.it-card-wide>div.it-card-content>div.wifi-common-password>span,
+#page#page#page#page #pageContent section.it-guide article.it-card.it-card-wide>div.it-card-content>div.wifi-common-password>strong,
+#page#page#page#page #pageContent section.it-guide>div.it-contact-title>span,
+#page#page#page#page #pageContent section.it-guide>div.it-contacts>article>span,
+#page#page#page#page #pageContent section.it-guide>div.it-contacts>article>strong,
+#page#page#page#page #pageContent section.it-guide>div.it-contacts>article>b,
+#page#page#page#page #pageContent section.benefit-event-guide>div.event-important>div.event-important-route>strong,
+#page#page#page#page #pageContent section.benefit-event-guide section.event-clean-ui>div.event-clean-heading>div>span,
+#page#page#page#page #pageContent section.benefit-event-guide section.event-clean-ui>div.event-quick-summary>article>small,
+#page#page#page#page #pageContent section.benefit-event-guide section.event-clean-ui>div.event-quick-summary>article>strong,
+#page#page#page#page #pageContent section.benefit-event-guide>section.event-clean-ui>div.event-main-tabs>button.event-main-tab.active,
+#page#page#page#page #pageContent section.benefit-event-guide section.event-clean-ui>div.event-main-tabs>button.event-main-tab.active>span,
+#page#page#page#page #pageContent section.benefit-event-guide section.event-clean-ui>div.event-main-tabs>button.event-main-tab>span,
+#page#page#page#page #pageContent section.benefit-event-guide section.event-clean-ui>section.event-main-panel.event-support-panel>div.event-table-filters>button.event-table-filter.active,
+#page#page#page#page #pageContent section.benefit-event-guide section.event-main-panel.event-support-panel>div.event-table-card>div.event-table-title>strong,
+#page#page#page#page #pageContent section.benefit-event-guide section.event-clean-ui>section.event-main-panel.event-support-panel>p.event-clean-notice>strong,
+#page#page#page#page #pageContent section.benefit-event-guide section.mutual-fee-section.mutual-fee-final-applied.mutual-fee-toggle-ready>header.mutual-fee-final-header>div>small,
+#page#page#page#page #pageContent section.benefit-event-guide section.mutual-fee-section.mutual-fee-final-applied.mutual-fee-toggle-ready>header.mutual-fee-final-header>div>h4,
+#page#page#page#page #pageContent section.benefit-event-guide section.event-main-panel.event-fee-panel>section.mutual-fee-section.mutual-fee-final-applied.mutual-fee-toggle-ready>p.mutual-fee-final-note>strong,
+#page#page#page#page #pageContent section.benefit-event-guide>div.event-image-tabs>button.event-image-tab.active>span,
+#page#page#page#page #pageContent section.benefit-event-guide div.event-image-tabs>button.event-image-tab.active>div>strong,
+#page#page#page#page #pageContent section.benefit-event-guide>div.event-image-tabs>button.event-image-tab.active>b,
+#page#page#page#page #pageContent section.benefit-event-guide>div.event-image-tabs>button.event-image-tab>span,
+#page#page#page#page #pageContent section.benefit-event-guide div.event-image-tabs>button.event-image-tab>div>strong,
+#page#page#page#page #pageContent section.benefit-event-guide>div.event-image-tabs>button.event-image-tab>b,
+#page#page#page#page #pageContent section.benefit-event-guide>div.event-main-viewer>div.event-viewer-top>span,
+#page#page#page#page #pageContent section.benefit-event-guide>div.event-main-viewer>div.event-viewer-top>button,
+#page#page#page#page #pageContent section.benefit-event-guide div.event-main-viewer>div.event-viewer-caption>div>span,
+#page#page#page#page #pageContent section.benefit-event-guide div.event-main-viewer>div.event-viewer-caption>div.event-image-controls>strong,
+#page#page#page#page #pageContent section.benefit-event-guide div.event-main-viewer>div.event-viewer-caption>div.event-image-controls>span,
+#page#page#page#page #pageContent section.benefit-event-guide>div.event-info-grid>article>span,
+#page#page#page#page #pageContent section.benefit-event-guide>div.event-info-grid>article>strong,
+#page#page#page#page #pageContent section.resort-guide>div.resort-brand-grid>article.resort-brand-card.sono>span,
+#page#page#page#page #pageContent section.resort-guide div.resort-brand-grid>article.resort-brand-card.sono>div>small,
+#page#page#page#page #pageContent section.resort-guide>div.resort-brand-grid>article.resort-brand-card.sono>em,
+#page#page#page#page #pageContent section.resort-guide>div.resort-brand-grid>article.resort-brand-card.hanwha>span,
+#page#page#page#page #pageContent section.resort-guide div.resort-brand-grid>article.resort-brand-card.hanwha>div>small,
+#page#page#page#page #pageContent section.resort-guide>div.resort-brand-grid>article.resort-brand-card.hanwha>em,
+#page#page#page#page #pageContent section.resort-guide>div.resort-days-section>div.resort-days-copy>span.resort-section-label,
+#page#page#page#page #pageContent section.resort-guide div.resort-days-card>div.resort-days-card-head>div>span,
+#page#page#page#page #pageContent section.resort-guide div.resort-days-card>div.resort-days-card-head>div>h4,
+#page#page#page#page #pageContent section.resort-guide div.resort-days-card>div.resort-days-table>div.resort-days-row>div.resort-rank,
+#page#page#page#page #pageContent section.resort-guide div.resort-days-card>div.resort-days-table>div.resort-days-row>div.total-days,
+#page#page#page#page #pageContent section.resort-guide div.resort-days-section>div.resort-days-card>div.resort-days-caption>strong,
+#page#page#page#page #pageContent section.resort-guide>div.resort-process>div.resort-process-heading>span,
+#page#page#page#page #pageContent section.resort-guide div.resort-process>div.resort-process-grid>article>b,
+#page#page#page#page #pageContent section.resort-guide>div.resort-notice-grid>article>strong,
+#page#page#page#page #pageContent section.resort-guide>div.resort-notice-grid>article.resort-warning>strong,
+#page#page#page#page #pageContent section.resort-guide>div.resort-image-modal>p,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-highlight-grid>article>b,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-tab-list>button.meal-tab.active>span,
+#page#page#page#page #pageContent section.meal-benefit-guide div.meal-tab-list>button.meal-tab.active>div>small,
+#page#page#page#page #pageContent section.meal-benefit-guide div.meal-tab-list>button.meal-tab.active>div>strong,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-tab-list>button.meal-tab.active>b,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-tab-list>button.meal-tab>span,
+#page#page#page#page #pageContent section.meal-benefit-guide div.meal-tab-list>button.meal-tab>div>small,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-tab-list>button.meal-tab>b,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-image-viewer>div.meal-viewer-bar>span,
+#page#page#page#page #pageContent section.meal-benefit-guide div.meal-image-viewer>div.meal-image-area>div.meal-cardnews-overlay>small,
+#page#page#page#page #pageContent section.meal-benefit-guide div.meal-image-viewer>div.meal-image-area>div.meal-cardnews-overlay>span,
+#page#page#page#page #pageContent section.meal-benefit-guide div.meal-image-viewer>div.meal-viewer-information>div.meal-viewer-copy>span,
+#page#page#page#page #pageContent section.meal-benefit-guide div.meal-viewer-information>div.meal-detail>div>strong,
+#page#page#page#page #pageContent section.meal-benefit-guide div.meal-image-viewer>div.meal-viewer-information>div.meal-controls>strong,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-notice-grid>article>span,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-notice-grid>article>strong,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-warning>span,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-warning>div>strong,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-header>div>span.workweek-eyebrow,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-time-grid>article.workweek-time-card.off>span,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-time-grid>article.workweek-time-card.start>span,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-time-grid>article.workweek-time-card.finish>span,
+#page#page#page#page #pageContent section.workweek-guide section.flex-work-notice>div.flex-work-heading>div>span,
+#page#page#page#page #pageContent section.workweek-guide article.flex-time-normal>div.flex-timeline>div.flex-time-point.start>strong,
+#page#page#page#page #pageContent section.workweek-guide article.flex-time-normal>div.flex-timeline>div.flex-time-point.start>span,
+#page#page#page#page #pageContent section.workweek-guide article.flex-time-normal>div.flex-timeline>div.flex-time-point.end>strong,
+#page#page#page#page #pageContent section.workweek-guide article.flex-time-normal>div.flex-timeline>div.flex-time-point.end>span,
+#page#page#page#page #pageContent section.workweek-guide section.flex-work-notice>div.flex-time-comparison>div.flex-change-arrow>span,
+#page#page#page#page #pageContent section.workweek-guide div.flex-time-comparison>article.flex-time-workweek>div.flex-time-title>b,
+#page#page#page#page #pageContent section.workweek-guide article.flex-time-workweek>div.flex-timeline>div.flex-time-point.start>strong,
+#page#page#page#page #pageContent section.workweek-guide article.flex-time-workweek>div.flex-timeline>div.flex-time-point.start>span,
+#page#page#page#page #pageContent section.workweek-guide article.flex-time-workweek>div.flex-timeline>div.flex-time-point.end>strong,
+#page#page#page#page #pageContent section.workweek-guide article.flex-time-workweek>div.flex-timeline>div.flex-time-point.end>span,
+#page#page#page#page #pageContent section.workweek-guide>section.flex-work-notice>div.flex-work-warning>span.flex-warning-mark,
+#page#page#page#page #pageContent section.workweek-guide section.flex-work-notice>div.flex-work-warning>div>strong,
+#page#page#page#page #pageContent section.workweek-guide div.flex-work-warning>div>p>b,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-image-section>div.workweek-image-copy>span,
+#page#page#page#page #pageContent section.workweek-guide div.workweek-schedule-board>div.workweek-board-top>div>span,
+#page#page#page#page #pageContent section.workweek-guide div.workweek-image-section>div.workweek-schedule-board>div.workweek-board-top>b,
+#page#page#page#page #pageContent section.workweek-guide div.workweek-schedule-board>div.workweek-track>div.workweek-track-rest>span,
+#page#page#page#page #pageContent section.workweek-guide div.workweek-schedule-board>div.workweek-track>div.workweek-track-work>span,
+#page#page#page#page #pageContent section.workweek-guide div.workweek-schedule-board>div.workweek-board-summary>article>small,
+#page#page#page#page #pageContent section.workweek-guide div.workweek-schedule-board>div.workweek-board-summary>article>strong,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-notice>span,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-notice>div>strong,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-culture-note>span,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-culture-note>strong,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-location-grid>article>strong,
+#page#page#page#page #pageContent div.staff-sale-guide.staff-sale-inside>div.staff-sale-info>article.staff-sale-step>strong,
+#page#page#page#page #pageContent div.staff-sale-guide.staff-sale-inside>div.staff-sale-link>a.staff-sale-button,
+#page#page#page#page #pageContent div.staff-sale-guide.staff-sale-inside>div.staff-sale-notice>strong,
+#page#page#page#page #pageContent section.butfit-info-board>div.butfit-membership-hero>div.butfit-membership-copy>b,
+#page#page#page#page #pageContent section.butfit-info-board div.butfit-pricing-card>div.butfit-pricing-head>div>span,
+#page#page#page#page #pageContent section.butfit-info-board>div.butfit-contact-card>div>h3,
+#page#page#page#page #pageContent section.butfit-info-board>div.butfit-contact-card>div.butfit-contact-name>strong,
+#page#page#page#page #pageContent section.evaluation-flow-v2>header.evaluation-flow-head>div>span,
+#page#page#page#page #pageContent section.evaluation-flow-v2 div.evaluation-flow-list>article>div.evaluation-flow-name>small,
+#page#page#page#page #pageContent section.evaluation-flow-v2 article>div.evaluation-flow-track>div>strong,
+#page#page#page#page #pageContent section.evaluation-flow-v2 div.evaluation-flow-list>article>div.evaluation-flow-track>i,
+#page#page#page#page #pageContent section.evaluation-flow-v2 article>div.evaluation-flow-track>div.evaluation-flow-focus>strong,
+#page#page#page#page #pageContent section.evaluation-flow-v2>footer>strong,
+#page#page#page#page #pageContent section.work-support-guide>header.work-support-head>div>span,
+#page#page#page#page #pageContent section.work-support-guide article.work-support-group>div.work-support-group-title>div>small,
+#page#page#page#page #pageContent section.work-support-guide div.work-support-links>a>span>small,
+#page#page#page#page #pageContent section.work-support-guide div.work-support-links>a>span>strong,
+#page#page#page#page #pageContent section.work-support-guide article.work-support-group>div.work-support-links>a>i,
+#page#page#page#page #pageContent section.work-support-guide article.work-support-group.work-support-accounting>div.work-support-group-title>div>small,
+#page#page#page#page #pageContent section.work-support-guide article.work-support-group.work-support-accounting>div.work-support-links>a>i,
+#page#page#page#page #pageContent section.tg.title-guide-restored>p.tg-lead>strong,
+#page#page#page#page #pageContent section.tg.title-guide-restored>div.tg-rules>article.tg-main>span,
+#page#page#page#page #pageContent div.tg-rules>article.tg-main>strong>em,
+#page#page#page#page #pageContent section.tg.title-guide-restored>div.tg-rules>article>span,
+#page#page#page#page #pageContent div.tg-rules>article>strong>em{font-weight:600!important}
+#page#page#page#page #pageContent h2,
+#page#page#page#page #pageContent section.company-overview>div.company-intro>h3,
+#page#page#page#page #pageContent section.company-overview section.company-ceo-panel>div.company-ceo-panel-inner>div.company-ceo-message>h4,
+#page#page#page#page #pageContent section.company-overview>div.company-section-heading>h4,
+#page#page#page#page #pageContent section.company-overview>div.company-section-heading.affiliate-heading>h4,
+#page#page#page#page #pageContent section.company-overview div.affiliate-orbit>div.affiliate-orbit-details>article.affiliate-orbit-panel>h5,
+#page#page#page#page #pageContent div.gw-guide section.gw-employee-directory>header.gw-directory-head>div>h3,
+#page#page#page#page #pageContent div.gw-guide section.gw-duty-guide>header.gw-duty-head>div>h4,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>header.gw-viewer-head>div.gw-count>span,
+#page#page#page#page #pageContent div.gw-guide section.pc-access-guide>div.pc-access-guide-header>div>h3,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer.tw-revealing>header.gw-viewer-head>div.gw-count>span,
+#page#page#page#page #pageContent div.gw-guide section.mobile-qr-modern>div.mobile-qr-header>div>h3,
+#page#page#page#page #pageContent div.gw-guide section.password-modern>header.password-modern-header>div>h3,
+#page#page#page#page #pageContent div.gw-guide section.password-modern>div.password-modern-main>section.password-key-card>strong.password-value,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer.tw-revealing>header.gw-viewer-head.attendance-hidden>div.gw-count>span,
+#page#page#page#page #pageContent div.gw-guide section.approval-modern>header.approval-modern-head>div>h3,
+#page#page#page#page #pageContent div.gw-guide section.gw-viewer>header.gw-viewer-head.attendance-hidden>div.gw-count>span,
+#page#page#page#page #pageContent div.gw-guide section.mobile-attendance-modern>header.attendance-modern-head>div>h3,
+#page#page#page#page #pageContent div.gw-guide section.flex-work-modern>header.flex-work-header>div>h3,
+#page#page#page#page #pageContent div.gw-guide section.exception-work-modern>header.exception-work-header>div>h3,
+#page#page#page#page #pageContent div.gw-guide section.exception-work-modern>section.exception-work-critical>div.exception-work-critical-grid>div.exception-critical-plus,
+#page#page#page#page #pageContent section.required-flow>header.rf-head>h3,
+#page#page#page#page #pageContent section.required-flow ol.rf-steps>li.rf-step>div.rf-lead>span.rf-num,
+#page#page#page#page #pageContent section.required-flow li.rf-step>div.rf-lead>div.rf-copy>h4,
+#page#page#page#page #pageContent section.gw-guide.erp-photo-guide.required-photo-guide>div.erp-intro.required-intro>div>h3,
+#page#page#page#page #pageContent section.gw-guide div.erp-viewer>div.erp-description>div>h4,
+#page#page#page#page #pageContent section.required-flow.erp-flow>header.rf-head>h3,
+#page#page#page#page #pageContent section.gw-guide.erp-photo-guide>div.erp-intro>div>h3,
+#page#page#page#page #pageContent section.gw-guide.erp-photo-guide>section.erp-document-guide>header>h4,
+#page#page#page#page #pageContent section.gw-guide section.erp-help-v2>header>div>h4,
+#page#page#page#page #pageContent section.required-flow.it-flow>header.rf-head>h3,
+#page#page#page#page #pageContent section.required-flow section.rf-step>div.rf-lead>div.rf-copy>h4,
+#page#page#page#page #pageContent section.required-flow.it-flow>section.rf-ref.it-contact>h4,
+#page#page#page#page #pageContent section.it-guide>div.it-guide-hero>h3,
+#page#page#page#page #pageContent section.it-guide>div.it-section-title>h4,
+#page#page#page#page #pageContent section.it-guide>div.it-contact-title>h4,
+#page#page#page#page #pageContent section.benefit-event-guide>div.event-guide-header>div>h3,
+#page#page#page#page #pageContent section.benefit-event-guide>div.event-important>div>strong,
+#page#page#page#page #pageContent section.resort-guide>div.resort-hero>div>h3,
+#page#page#page#page #pageContent section.resort-guide>div.resort-brand-grid>article.resort-brand-card.sono>b,
+#page#page#page#page #pageContent section.resort-guide>div.resort-brand-grid>article.resort-brand-card.hanwha>b,
+#page#page#page#page #pageContent section.resort-guide>div.resort-days-section>div.resort-days-copy>h4,
+#page#page#page#page #pageContent section.resort-guide>div.resort-process>div.resort-process-heading>h4,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-guide-header>div>h3,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-highlight-grid>article>strong,
+#page#page#page#page #pageContent section.meal-benefit-guide>div.meal-highlight-grid>article>b,
+#page#page#page#page #pageContent section.meal-benefit-guide div.meal-image-viewer>div.meal-viewer-information>div.meal-viewer-copy>h4,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-header>div>h3,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-time-grid>article.workweek-time-card.off>strong,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-time-grid>article.workweek-time-card.start>strong,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-time-grid>article.workweek-time-card.finish>strong,
+#page#page#page#page #pageContent section.workweek-guide section.flex-work-notice>div.flex-work-heading>div>h4,
+#page#page#page#page #pageContent section.workweek-guide>div.workweek-image-section>div.workweek-image-copy>h4,
+#page#page#page#page #pageContent div.staff-sale-guide.staff-sale-inside>div.staff-sale-link>div.staff-sale-link-text>strong,
+#page#page#page#page #pageContent section.butfit-info-board>div.butfit-membership-hero>div.butfit-membership-copy>h3,
+#page#page#page#page #pageContent section.butfit-info-board>div.butfit-pricing-card>div.butfit-pricing-head>strong,
+#page#page#page#page #pageContent section.butfit-info-board div.butfit-pricing-card>div.butfit-pricing-grid>article>strong,
+#page#page#page#page #pageContent section.evaluation-flow-v2>header.evaluation-flow-head>div>h3,
+#page#page#page#page #pageContent section.evaluation-flow-v2 div.evaluation-flow-list>article>div.evaluation-flow-name>span,
+#page#page#page#page #pageContent section.evaluation-flow-v2 div.evaluation-flow-list>article>div.evaluation-flow-name>h4,
+#page#page#page#page #pageContent section.work-support-guide>header.work-support-head>div>h3,
+#page#page#page#page #pageContent section.work-support-guide div.work-support-groups>article.work-support-group>div.work-support-group-title>b,
+#page#page#page#page #pageContent section.work-support-guide article.work-support-group>div.work-support-group-title>div>h4,
+#page#page#page#page #pageContent section.work-support-guide div.work-support-groups>article.work-support-group.work-support-accounting>div.work-support-group-title>b,
+#page#page#page#page #pageContent section.work-support-guide article.work-support-group.work-support-accounting>div.work-support-group-title>div>h4,
+#page#page#page#page #pageContent section.tg.title-guide-restored>div.tg-rules>article.tg-main>strong,
+#page#page#page#page #pageContent section.tg.title-guide-restored>div.tg-rules>article>strong{font-weight:700!important}
+#page#page#page#page #pageContent .event-support-table tbody td{font-weight:400!important}
+#page#page#page#page #pageContent .event-support-table tbody td:first-child,
+#page#page#page#page #pageContent .event-support-table .event-category-label{font-weight:600!important}
+#page#page#page#page #pageContent .event-support-table :is(.event-money,.event-leave){font-weight:500!important}
+html body .header .header-menu :is(.header-home,.header-menu-trigger){font-weight:600!important}
+html body .header .header-dropdown button{font-weight:500!important}
+html body #network h3{font-weight:700!important}
+/* 순서가 있는 단계만 번호: 1, 2, 3 */
+#page#page#page#page #pageContent .gw-step>strong::before{content:counter(gwstep)!important;font-weight:500!important}
+#page#page#page#page #pageContent .rf-num,
+#page#page#page#page #pageContent .resort-process-grid>article>span::before,
+#page#page#page#page #pageContent .staff-sale-number::before{font-size:32px!important;font-weight:700!important;line-height:1.2!important}
+#page#page#page#page #pageContent :is(.mobile-qr-step>small,.approval-screen-copy>span,.attendance-step-number,.flex-work-step-number,.exception-work-number){font-size:20px!important;font-weight:700!important;line-height:1.3!important;letter-spacing:0!important;color:#e32526!important}
+/* 순서가 없는 목록은 번호를 뺌 */
+#page#page#page#page #pageContent :is(.evaluation-flow-name>span,.work-support-group-title>b,.business-list>div>span,.affiliate-orbit-button>span,.exception-work-type>small,.meal-notice-grid>article>span){display:none!important}
+#page#page#page#page #pageContent :is(.mobile-qr-step>small,.approval-screen-copy>span,.attendance-step-number,.flex-work-step-number,.exception-work-number){font-family:inherit!important}
+#page#page#page#page #pageContent .business-list>div{grid-template-columns:128px minmax(0,1fr)!important}
+#page#page#page#page #pageContent .business-list>div>strong{grid-column:1!important}
+#page#page#page#page #pageContent .business-list>div>:is(p,small){grid-column:2!important}
+@media (max-width:760px){
+#page#page#page#page #pageContent .business-list>div{grid-template-columns:minmax(0,1fr)!important}
+#page#page#page#page #pageContent .business-list>div>:is(p,small){grid-column:1!important}
+}
+#page#page#page#page #pageContent :is(.gw-duty-steps>li>b,.password-route-number){font-family:inherit!important;font-size:20px!important;font-weight:700!important;line-height:1.3!important;color:#e32526!important}
+
+/* 홈 첫 화면 (home-hero.js) */
+html body .hero.hx-on#hero .dashcam,html body .hero.hx-on#hero .dashcam::before{display:none!important;animation:none!important}
+html body .hero.hx-on#hero :is(.hero-copy,.vx5000-copy,.vx5000-copy>h2,.vx5000-copy>p,.vx5000-award-badge){animation:none!important;translate:none!important}
+html body .hero.hx-on#hero .hx{position:absolute;inset:0;z-index:10;overflow:hidden;background:#030507}
+html body .hero.hx-on#hero .hx>*{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;margin:0;will-change:transform,opacity}
+html body .hero.hx-on#hero .hx img{max-width:none;width:1513px;height:1024px}
+html body .hero.hx-on#hero .hx .drive-video{animation:none!important;opacity:1!important;transform-origin:0 0!important;object-fit:cover!important;inset:auto!important;left:0!important;top:0!important;max-width:none!important;max-height:none!important;filter:none}
+.hx-light{width:1000px;height:1000px;background:radial-gradient(closest-side,rgba(206,214,226,.5),rgba(160,171,188,.3) 34%,rgba(118,129,147,.11) 66%,transparent)}
+html body .hero.hx-on#hero .vx5000-copy{z-index:24!important}html body .hero.hx-on#hero .vx5000-award-badge{z-index:24!important}
+html body .hero.hx-on#hero .hx .hx-light{z-index:1}
+html body .hero.hx-on#hero .hx .hx-phone{z-index:2}
+html body .hero.hx-on#hero .hx>.drive-video{z-index:3!important;outline:1px solid transparent}
+html body .hero.hx-on#hero .hx .hx-cam{z-index:4}
+/* 수상 표시: 상자 없이 글씨만 */
+html body .hero.hx-on#hero .vx5000-award-badge{min-width:0!important;padding:0!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;backdrop-filter:none!important;right:7vw!important;bottom:7.5%!important;text-align:right!important}
+html body .hero.hx-on#hero .vx5000-award-badge b{margin:0 0 8px!important;font-size:32px!important;font-weight:700!important;line-height:1.1!important;letter-spacing:-.04em!important}
+html body .hero.hx-on#hero .vx5000-award-badge :is(span,small){display:inline!important;margin:0!important;font-size:14px!important;font-weight:500!important;letter-spacing:0!important;color:rgba(255,255,255,.72)!important}
+html body .hero.hx-on#hero .vx5000-award-badge small::before{content:" · "}
+html body .hero.hx-on#hero .vx5000-copy>p:last-child{font-weight:500!important}
+@media (max-width:760px){
+html body .hero.hx-on#hero .vx5000-award-badge{top:60%!important;bottom:auto!important;left:24px!important;right:24px!important;text-align:left!important}
+html body .hero.hx-on#hero .vx5000-award-badge b{font-size:22px!important;margin-bottom:5px!important}
+html body .hero.hx-on#hero .vx5000-award-badge :is(span,small){font-size:13px!important}
+}
+/* PC: 글씨를 왼쪽 위로 모음 */
+.hx-word{display:none}
+@media (min-width:901px){
+html body .hero.hx-on#hero .vx5000-copy{display:flex!important;flex-direction:column;align-items:flex-start;top:21.5%!important;bottom:auto!important;max-width:none!important}
+html body .hero.hx-on#hero .vx5000-copy>h2{margin:0!important;order:1}
+html body .hero.hx-on#hero .vx5000-copy>p:last-child{order:2;margin:24px 0 0!important}
+html body .hero.hx-on#hero .hx-word{display:block;margin-bottom:10px;font-size:20px;font-weight:600;line-height:1.5;letter-spacing:-.02em;color:#fff}
+html body .hero.hx-on#hero .vx5000-copy>.vx5000-award-badge{order:3;position:static!important;margin:36px 0 0!important;text-align:left!important}
+html body .hero.hx-on#hero .vx5000-copy>.vx5000-award-badge b{font-size:28px!important}
+}
+@media (min-width:761px){html body #hero .hero-copy>p .hx-br{display:none!important}html body #hero .hero-copy>p:last-child{max-width:none!important;white-space:nowrap}}
+html body .hero#hero .hero-copy>p:last-child{font-size:20px!important;font-weight:600!important;line-height:1.5!important;letter-spacing:-.02em!important;color:#fff!important}
+@media (max-width:760px){html body .hero#hero .hero-copy>p:last-child{font-size:17px!important}}
+/* 휴양시설: 연도 표시, 비용 안내 */
+#page#page#page #pageContent .resort-guide .resort-year{display:inline-block!important;margin-top:4px!important;font-size:15px!important;font-weight:600!important;letter-spacing:0!important;color:#e32526!important}
+#page#page#page #pageContent .resort-guide .resort-cost{margin:18px 0 0!important;padding:0!important}
+#page#page#page #pageContent .resort-guide .resort-cost>div{display:grid!important;grid-template-columns:80px minmax(0,1fr)!important;gap:12px!important;padding:4px 0!important}
+#page#page#page #pageContent .resort-guide .resort-cost dt{margin:0!important;font-size:15px!important;line-height:1.7!important;font-weight:700!important;color:#14181e!important}
+#page#page#page #pageContent .resort-guide .resort-cost dd{margin:0!important;font-size:15px!important;line-height:1.7!important;color:#4d5560!important;word-break:keep-all!important}
