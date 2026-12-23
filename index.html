@@ -20908,9 +20908,11 @@ document.addEventListener('click',event=>{
     }));
     drawer.innerHTML=`<div class="mobile-menu-panel" role="dialog" aria-modal="true" aria-label="온보딩 안내 메뉴"><div class="mobile-menu-head"><strong>온보딩 안내</strong><button type="button" class="mobile-menu-close" aria-label="메뉴 닫기">×</button></div>${groups.map(group=>`<section class="mobile-menu-section"><strong>${group.name}</strong><div class="mobile-menu-links">${group.items.map(item=>`<button type="button" data-mobile-open="${item}">${item}</button>`).join('')}</div></section>`).join('')}</div>`;
     document.body.appendChild(drawer);
-    const close=()=>{drawer.classList.remove('open');drawer.setAttribute('aria-hidden','true');toggle.setAttribute('aria-expanded','false');document.body.style.overflow='';};
-    const open=()=>{drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');toggle.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';drawer.querySelector('.mobile-menu-close').focus();};
-    toggle.addEventListener('click',open);
+    const close=()=>{drawer.classList.remove('open');drawer.setAttribute('aria-hidden','true');toggle.setAttribute('aria-expanded','false');toggle.textContent='안내 메뉴';document.documentElement.classList.remove('mobile-menu-on');document.body.style.overflow='';};
+    const open=()=>{drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');toggle.setAttribute('aria-expanded','true');toggle.textContent='닫기';document.documentElement.classList.add('mobile-menu-on');document.body.style.overflow='hidden';drawer.querySelector('.mobile-menu-panel').scrollTop=0;};
+    toggle.addEventListener('click',()=>drawer.classList.contains('open')?close():open());
+    header.querySelector('.logo')?.addEventListener('click',close);
+    matchMedia('(min-width:851px)').addEventListener('change',event=>{if(event.matches&&drawer.classList.contains('open'))close();});
     drawer.querySelector('.mobile-menu-close').addEventListener('click',close);
     drawer.addEventListener('click',event=>{
       if(event.target===drawer){close();return;}
@@ -38597,7 +38599,7 @@ body.mobile-guide-lightbox-open{overflow:hidden;}
 </script>
 <link rel="stylesheet" href="./design-cleanup.css?v=7">
 <link rel="stylesheet" href="./corporate-angular-theme.css?v=2">
-<link rel="stylesheet" href="./design-polish.css?v=73">
+<link rel="stylesheet" href="./design-polish.css?v=74">
 <script id="design-polish-motion">
 (function(){
   var mq=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)');

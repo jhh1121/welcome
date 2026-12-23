@@ -2771,3 +2771,19 @@ html body #history .history-item b{font-size:36px!important}
 #page#page#page#page#page#page #pageContent .workweek-time-card>strong,
 #page#page#page#page#page#page #pageContent .butfit-pricing-grid strong{font-size:var(--fs-big)!important}
 /* ==== 글씨 크기 기준 끝 ==== */
+
+/* ==== 휴대폰 안내 메뉴 ==== */
+@media (max-width:850px){
+  html .mobile-menu-drawer{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}
+  html .mobile-menu-drawer .mobile-menu-panel{inset:72px 0 0;width:auto;max-width:none;padding:6px 23px 32px 31px;background:#fff;box-shadow:none}
+  html .mobile-menu-drawer .mobile-menu-head{display:none}
+  html .mobile-menu-drawer .mobile-menu-section{margin:0;padding:20px 0 12px;border-top:1px solid #e6e8eb}
+  html .mobile-menu-drawer .mobile-menu-head+.mobile-menu-section{border-top:0}
+  html .mobile-menu-drawer .mobile-menu-section>strong{margin:0 0 4px;color:#6b7280;font-size:13px;font-weight:600;letter-spacing:0}
+  html .mobile-menu-drawer .mobile-menu-links{gap:0}
+  html .mobile-menu-drawer .mobile-menu-links button{min-height:44px;padding:0;border:0;background:transparent;color:#14181e;font-size:17px;font-weight:600}
+  html .mobile-menu-drawer .mobile-menu-links button::after{content:none}
+  html .mobile-menu-drawer .mobile-menu-links button:active{color:#e32526;transform:none}
+  html.mobile-menu-on body .header.header{background:#fff!important;border-bottom:1px solid #e6e8eb!important}
+  html.mobile-menu-on body .header.header .mobile-menu-toggle{padding-right:0;border-color:transparent!important;background:transparent!important;color:#14181e!important;text-align:right}
+}
