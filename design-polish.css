@@ -2787,3 +2787,7 @@ html body #history .history-item b{font-size:36px!important}
   html.mobile-menu-on body .header.header{background:#fff!important;border-bottom:1px solid #e6e8eb!important}
   html.mobile-menu-on body .header.header .mobile-menu-toggle{padding-right:0;border-color:transparent!important;background:transparent!important;color:#14181e!important;text-align:right}
 }
+
+/* 버핏그라운드 문의 연락처 */
+#page#page#page#page#page#page #pageContent .butfit-contact-card .butfit-contact-line{margin:6px 0 0!important;color:#4b5563!important;font-size:var(--fs-body)!important;line-height:1.6!important;font-weight:400!important}
+#page#page#page#page#page#page #pageContent .butfit-contact-card .butfit-contact-line a{color:inherit!important;font-weight:400!important;text-decoration:underline!important;text-underline-offset:3px}
